@@ -1,0 +1,15 @@
+- type: about
+  title: About
+  url: /about/
+- type: dates
+  title: Blog
+  url: /blog/
+- type: projects
+  title: Projects
+  url: /projects/
+#- type: categories
+#  title: Categories
+#  url: /categories/
+#- type: tags
+#  title: Tags
+#  url: /tags/
